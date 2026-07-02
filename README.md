@@ -1,5 +1,5 @@
 # SHopping list
 - Bread
-- Milk
+- Oat Milk
 - Apples
 - Eggs
