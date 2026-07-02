@@ -1,5 +1,6 @@
 # SHopping list
 - Bread
-- Chocolate Milk
-- green Apples
+- Chocolate Mill
+- Oat Milk
+- red Apples
 - Eggs
